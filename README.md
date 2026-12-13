@@ -1,5 +1,10 @@
 # look
 
+> The code moved to the folder
+> [`look/`](https://github.com/rails49/rails49/tree/main/look) of
+> `rails49/rails49`. This repository is archived. Its open issues were
+> transferred to `rails49/rails49`. Its tags and closed issues stay here.
+
 The band, the rail, the dialogs and the widget styling shared by rails49's
 UIs: `control`, `occupancy`, the dcc-ex UI, the landing page and the
 installation page. Each of them draws its chrome from this package instead of
